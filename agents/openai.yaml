@@ -1,0 +1,9 @@
+interface:
+  display_name: "Serenity.skill"
+  short_description: "Turns investment agents into constraint-first research partners"
+  brand_color: "#111827"
+  default_prompt: "Use serenity-skill to deeply research a market theme, give a verdict card, map the value chain, build a constraint ladder, rank the research queue, show the evidence ledger, and name downgrade triggers."
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools: []
